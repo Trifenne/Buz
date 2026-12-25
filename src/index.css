@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #fff;
+  background: #080312;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+html { background: #080312; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: #080312; }
+button, input, select, textarea { font: inherit; }
+button { -webkit-tap-highlight-color: transparent; }
+
+@keyframes bp-pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(236, 34, 255, .35), 0 0 26px rgba(236, 34, 255, .22); } 50% { box-shadow: 0 0 0 7px rgba(236, 34, 255, 0), 0 0 40px rgba(236, 34, 255, .38); } }
+@keyframes bp-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+@keyframes bp-shimmer { from { background-position: 0 0; } to { background-position: 200% 0; } }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes slideIn { from { opacity: 0; transform: translateX(-16px); } to { opacity: 1; transform: translateX(0); } }
+
+.bp-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 72% 2%, rgba(115, 20, 183, .26), transparent 28rem),
+    radial-gradient(circle at 12% 75%, rgba(66, 12, 129, .24), transparent 30rem),
+    #080312;
+}
+.bp-panel { background: linear-gradient(145deg, rgba(38, 13, 77, .88), rgba(16, 8, 37, .94)); border: 1px solid rgba(160, 73, 255, .34); box-shadow: 0 18px 50px rgba(0, 0, 0, .28), inset 0 1px rgba(255,255,255,.04); }
+.bp-panel-soft { background: linear-gradient(145deg, rgba(31, 14, 64, .84), rgba(19, 8, 42, .9)); border: 1px solid rgba(128, 58, 224, .27); }
+.bp-gradient-text { background: linear-gradient(90deg, #fff 4%, #f438ff 52%, #ff9a32 100%); background-clip: text; -webkit-background-clip: text; color: transparent; }
+.bp-neon { box-shadow: 0 0 0 1px rgba(232, 55, 255, .65), 0 0 25px rgba(232, 55, 255, .32); }
+.bp-scrollbar::-webkit-scrollbar { width: 7px; height: 7px; }
+.bp-scrollbar::-webkit-scrollbar-track { background: rgba(255,255,255,.04); }
+.bp-scrollbar::-webkit-scrollbar-thumb { background: #7233c8; border-radius: 99px; }
+
+@media (max-width: 767px) {
+  .bp-mobile-scroll { overflow-x: auto; scrollbar-width: none; }
+  .bp-mobile-scroll::-webkit-scrollbar { display: none; }
+}
